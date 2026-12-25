@@ -1,6 +1,6 @@
 # **Design and Implementation of an AI- Enhanced, Customer-Driven Smart Shopping Comparison and Marketplace Application Using Kotlin and Agile Scrum Methodology**
 
-<img width="500" height="1000" alt="image" src="https://github.com/user-attachments/assets/32faa398-c420-410b-bbd3-f88c98fecd32" /> <img width="500" height="1000" alt="image" src="https://github.com/user-attachments/assets/e6d94bd2-7975-411d-a2ed-4a01f9986369" />
+<img width="300" height="1000" alt="image" src="https://github.com/user-attachments/assets/32faa398-c420-410b-bbd3-f88c98fecd32" /> <img width="300" height="1000" alt="image" src="https://github.com/user-attachments/assets/e6d94bd2-7975-411d-a2ed-4a01f9986369" />
 
 
 
