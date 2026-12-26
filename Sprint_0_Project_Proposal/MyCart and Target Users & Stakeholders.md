@@ -1,7 +1,7 @@
 # **MyCart is…**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/43c4160b-acd2-4173-9294-1e4eb6339c82"" alt="MyCart Logo" width="164">
+  <img src="https://github.com/user-attachments/assets/aeeb8845-d96c-48d8-8346-95a0546b4244" alt="MyCart Logo" width="300" height="300">
 </p>
 
 
