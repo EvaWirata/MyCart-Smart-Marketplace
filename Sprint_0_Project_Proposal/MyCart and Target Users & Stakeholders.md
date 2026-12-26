@@ -1,0 +1,17 @@
+# **MyCart is…**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/43c4160b-acd2-4173-9294-1e4eb6339c82"" alt="MyCart Logo" width="164">
+</p>
+
+
+
+## **MyCart is an online shopping app.**
+The purpose of MyCart is
+- MyCart's own marketplace: products listed inside the app.
+- develop a smart shopping marketplace application that enables users to search and compare products.
+- follow links to external product pages, discover retailers, and shop from brands.
+- with an AI Advisor for personalized recommendations based on customer real needs.
+
+
+
