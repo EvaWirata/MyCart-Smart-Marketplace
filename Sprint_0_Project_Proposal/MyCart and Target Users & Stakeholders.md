@@ -15,3 +15,11 @@ The purpose of MyCart is
 
 
 
+# **Target Users & Stakeholders**
+
+<img width="1486" height="854" alt="image" src="https://github.com/user-attachments/assets/f9f90712-99b2-4f8f-b0ba-10e11edd8160" />
+
+
+
+
+
