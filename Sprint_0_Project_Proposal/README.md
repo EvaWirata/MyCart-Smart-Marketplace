@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/43c4160b-acd2-4173-9294-1e4eb6339c82"" alt="MyCart Logo" width="164">
+</p>
+
 # **My cart- Design and Implementation of an AI-Enhanced, Customer-Driven Smart Shopping Comparison and Marketplace Application Using Kotlin and Agile Scrum Methodology**
 
 
