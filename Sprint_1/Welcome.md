@@ -1,8 +1,13 @@
-## Welcome Screen
+# **Welcome**
+
+<img width="412" height="892" alt="image" src="https://github.com/user-attachments/assets/93bfc29e-804c-4cf5-830d-637c7873f2c0" />
+
+
+
 
 The Welcome Screen is the first screen displayed when the user opens the MyCart application. It shows the application name and a loading indicator, then automatically navigates to the next screen after 5 seconds.
 
-### Features
+## **Features**
 - Displays "MyCart" and "Welcome" text
 - Shows a CircularProgressIndicator
 - Automatically calls `onFinished()` after a 5-second delay using `LaunchedEffect`
