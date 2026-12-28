@@ -1,4 +1,4 @@
-## Forgot Password
+# **Forgot Password**
 
 The Forgot Password feature allows users who have forgotten their password to request a password reset email. When the user taps the "Forgot Password?" button on the Login screen, a dialog appears asking for their email address. The system then sends a reset email using Firebase Authentication.
 
