@@ -71,5 +71,6 @@ fun WelcomeScreen(
 
 
 https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Source%20Code/Welcome_code.png
+https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Source%20Code/Welcome_code_2.png
 
 
