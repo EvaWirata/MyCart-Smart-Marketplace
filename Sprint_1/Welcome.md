@@ -10,9 +10,14 @@
 
 ## **Welcome Screenshot**
 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/bf93ae21-8c1c-485c-b2c2-4248d7ddb82c" width="422" height="847" alt="image">
+</p>
 
 
-The Welcome Screen is the first screen displayed when the user opens the MyCart application. It shows the application name and a loading indicator, then automatically navigates to the next screen after 5 seconds.
+
+
+The Welcome is the first screen displayed when the user opens the MyCart application. It shows the application name and a loading indicator, then automatically navigates to the next screen after 5 seconds.
 
 ## **Features**
 - Displays "MyCart" and "Welcome" text
