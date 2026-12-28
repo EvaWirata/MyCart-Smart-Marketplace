@@ -1,7 +1,8 @@
 # **Welcome**
 
-<img width="412" height="892" alt="image" src="https://github.com/user-attachments/assets/93bfc29e-804c-4cf5-830d-637c7873f2c0" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/93bfc29e-804c-4cf5-830d-637c7873f2c0" alt="MyCart Logo" width="412" height="892">
+</p>
 
 
 
@@ -12,7 +13,7 @@ The Welcome Screen is the first screen displayed when the user opens the MyCart 
 - Shows a CircularProgressIndicator
 - Automatically calls `onFinished()` after a 5-second delay using `LaunchedEffect`
 
-### Source Code
+## **Source Code**
 ```kotlin
 package com.ahmetocak.shoppingapp.presentation.welcome
 
