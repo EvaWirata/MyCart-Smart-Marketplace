@@ -68,7 +68,11 @@ fun WelcomeScreen(
 
 ![Welcome Screen](Images/1%20Welcome_Screenshot.png)
 
+```
 
+
+
+### **More***
 
 https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Source%20Code/Welcome_code.png
 https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Source%20Code/Welcome_code_2.png
