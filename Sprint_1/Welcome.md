@@ -78,3 +78,53 @@ https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Source%
 https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Source%20Code/Welcome_code_2.png
 
 
+
+## **Use Case Diagram**
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/268459dc-f2b9-42d5-9472-354fefb54174" alt="image" width="1511" height="881"  >
+</p>
+
+https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Images/1%20Use%20Case.drawio.png
+
+
+
+## **Login Sequence Diagram**
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/1e369566-8342-47c8-837f-684b53377a8b" alt="image" width="1144" height="793">
+</p>
+
+https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Images/2%20Login%20Sequence.drawio.png
+
+
+
+## **Hierarchical Task Analysis (HTA) Diagram**
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/bc9731c8-b6d3-487d-827d-148732d7a709" alt="image" width="1366" height="590">
+</p>   
+
+https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Images/3%20HTA.drawio.png
+
+
+
+## **Finite State Machine (FSM) Diagram**
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/763287ed-44bf-4ad3-826b-61020f2f3530" alt="image" width="1774" height="1032">
+</p>   
+
+https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Images/4%20FSM.drawio.png
+
+
+
+## **Data flow (DFD) and Control Flow Diagram**
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/bbee2cc9-25d5-4469-b638-717ce160ff16" alt="image" width="1512" height="872">
+</p>   
+
+https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Images/5%20DFD%2B6%20Control%20Flow.drawio.png
+
+
