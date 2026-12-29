@@ -112,7 +112,7 @@ https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Images/
 ## **Login Sequence Diagram**
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/bbb8225f-fa0e-43af-be3e-79e9a9e71669" alt="image" width="1511" height="881">
+<img src="https://github.com/user-attachments/assets/1e369566-8342-47c8-837f-684b53377a8b" alt="image" width="1144" height="793">
 </p>
 
 https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Images/2%20Login%20Sequence.drawio.png
