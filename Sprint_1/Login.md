@@ -12,8 +12,6 @@
 
 ## **Login Screenshot**
 
-
-
 <p align="center">
 <img src="https://github.com/user-attachments/assets/c7547507-6a32-4597-8ec2-40c353bc0c4b" alt="image" width="425" height="847">
 </p>
@@ -112,8 +110,6 @@ https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Images/
 
 
 ## **Login Sequence Diagram**
-
-
 
 <p align="center">
 <img src="https://github.com/user-attachments/assets/bbb8225f-fa0e-43af-be3e-79e9a9e71669" alt="image" width="1511" height="881">
