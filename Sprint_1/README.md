@@ -47,3 +47,14 @@ Sprint 1 Feedback-3 (Nov 30, 2026)
 <p align="center">
 <img src="https://github.com/user-attachments/assets/a2b48ce7-cb8c-40e2-b3b6-1348df34cfaa" alt="image" width="1627" height="292" >
 </p>  
+
+
+
+### YouTube link(s)
+
+https://www.youtube.com/watch?v=9IR_T7qubyc
+
+
+### LinkedIn post link(s)
+
+https://lnkd.in/p/gXJg9PRU
