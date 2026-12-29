@@ -38,4 +38,12 @@ Sprint 1 Feedback (Oct 19, 2026)
 <img src="https://github.com/user-attachments/assets/250d7405-34fb-47c3-8780-cd24b7297617" alt="image" width="1628" height="536">
 </p>  
 
+Sprint 1 Feedback-2 (Nov 23, 2026)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/7805a4c9-2b30-4c99-a72b-91961e6410dc" alt="image" width="1627" height="780">
+</p>  
 
+Sprint 1 Feedback-3 (Nov 30, 2026)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/a2b48ce7-cb8c-40e2-b3b6-1348df34cfaa" alt="image" width="1627" height="292" >
+</p>  
