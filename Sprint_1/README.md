@@ -25,3 +25,14 @@ Sprint 1 focused on implementing the core authentication features of the MyCart 
 ## **Testing**
 Basic testing was performed for valid and invalid login credentials, successful sign-up, and the Forgot Password flow.
 
+
+
+## **Sprint 1Feedback**
+
+
+<img src="https://github.com/user-attachments/assets/65671631-1c0b-47c7-9c3e-0939a3630e46" alt="image" width="1705" height="807">
+<p>
+  
+
+
+
