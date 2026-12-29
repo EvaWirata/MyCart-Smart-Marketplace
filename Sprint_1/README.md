@@ -29,10 +29,13 @@ Basic testing was performed for valid and invalid login credentials, successful 
 
 ## **Sprint 1Feedback**
 
-
-<img src="https://github.com/user-attachments/assets/65671631-1c0b-47c7-9c3e-0939a3630e46" alt="image" width="1705" height="807">
-<p>
+Sprint 1 Feedback (Oct 19, 2026)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/45bbd157-6854-4583-9f70-c6f2fe29ce14" alt="image" width="1705" height="807">
+</p>  
   
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/250d7405-34fb-47c3-8780-cd24b7297617" alt="image" width="1628" height="536">
+</p>  
 
 
