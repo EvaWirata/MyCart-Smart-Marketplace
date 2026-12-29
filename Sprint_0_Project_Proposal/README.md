@@ -89,17 +89,17 @@ Sprint 0 helped make the project smaller and clearer. The important decision was
 
 
 
-### YouTube link(s)
+## **YouTube link(s)**
 https://youtu.be/O4ywSMkyOYw
 
 
 
-### LinkedIn post link(s)
+## **LinkedIn post link(s)**
 https://www.linkedin.com/posts/ava-korkitcharoenkul_my-cart-online-shopping-cart-management-activity-7509271996791332864-Ovg0?utm_source=share&utm_medium=member_desktop&rcm=ACoAADzMcIkBRJwBv_on0r16IR0cAYkpfjDceuo
 
 
 
-### References or resources used
+## **References or resources used**
 - MY CART proposal slides
 - Competitor app reviews for Amazon and eBay
 - Agile sprint plan from the project presentation
