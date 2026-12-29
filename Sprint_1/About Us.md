@@ -71,7 +71,7 @@ fun AboutUsScreen(
 
 
 
-## **More Source Code
+## **More Source Code**
 https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Source%20Code/about%20us_code.png
 
 
