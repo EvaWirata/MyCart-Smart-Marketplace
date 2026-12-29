@@ -1,8 +1,26 @@
 # **Forgot Password**
 
+## **Forgot Password GUI**
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/f610df5b-78b4-42e9-a8bb-7ab508351cca" alt="image" width="412" height="892">
+</p>
+
+
+
+## **Forgot Password Screenshot**
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/94256330-63d6-4587-bbc7-166ac9057b5d" alt="image" width="422" height="837">
+</p>
+
+
+
 The Forgot Password feature allows users who have forgotten their password to request a password reset email. When the user taps the "Forgot Password?" button on the Login screen, a dialog appears asking for their email address. The system then sends a reset email using Firebase Authentication.
 
-### Features
+
+
+## **Features**
 - Forgot Password button on Login screen
 - Dialog for entering email address
 - Email validation
@@ -10,7 +28,9 @@ The Forgot Password feature allows users who have forgotten their password to re
 - Success Toast message after email is sent
 - Error handling for invalid email
 
-### Source Code (LoginViewModel.kt)
+
+
+## **Source Code (LoginViewModel.kt)**
 ```kotlin
 fun showPasswordResetDialog() {
     _uiState.update { it.copy(showPasswordResetDialog = true) }
@@ -78,4 +98,9 @@ if (uiState.showPasswordResetDialog) {
         }
     }
 }
+```
 
+
+
+### **More Source Codes**
+https://github.com/EvaWirata/MyCart-Smart-Marketplace/blob/main/Sprint_1/Source%20Code/Login_code_view3.png
