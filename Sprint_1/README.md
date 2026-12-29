@@ -1,5 +1,17 @@
 # **Sprint 1 – Authentication Features**
 
+<p align="center">
+<img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/8ed11e7c-f463-4c26-b305-534e9ad88dfb" />
+<img src="https://github.com/user-attachments/assets/7c0c4cd2-fb8d-40e7-8a04-e32d382dcdba" alt="image" width="300" height="600"> <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/2563b581-daa4-4b0a-bf04-e09bc8250867"> 
+</p>
+
+<p align="center">
+  <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/92ec3dfa-ddb3-4722-a9f0-5e7daa77a762" style="margin-right: 10px;" />
+  <img width="300" height="600" alt="image" src="https://github.com/user-attachments/assets/c974dc31-1d71-4354-b004-885d2da65efa" />
+</p>
+
+
+
 ## **Overview**
 Sprint 1 focused on implementing the core authentication features of the MyCart application. These features are required before users can access the main shopping functionality.
 
