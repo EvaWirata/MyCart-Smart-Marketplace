@@ -33,14 +33,6 @@ The purpose of this project is to develop a smart shopping marketplace applicati
 
 
 
-
- 
-
-
-
-
-
-
 ### https://www.linkedin.com/in/ava-korkitcharoenkul/
 
 
